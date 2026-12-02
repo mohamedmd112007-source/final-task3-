@@ -1,0 +1,150 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 30px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #eaf4ff, #d8e9f7);
+    color: #243447;
+    font-family: Tahoma, Arial, sans-serif;
+    text-align: center;
+    line-height: 1.8;
+    transition: background 0.35s ease;
+}
+
+.profile-card {
+    width: min(100%, 720px);
+    padding: 38px 28px;
+    background: #fff;
+    border: 1px solid #d8e5f2;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(28, 67, 105, 0.12);
+}
+
+.profile-icon {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 14px;
+    display: grid;
+    place-items: center;
+    background: #e8f2ff;
+    border-radius: 50%;
+    font-size: 36px;
+}
+
+h1 {
+    margin: 8px 0;
+    color: #0759a5;
+    font-size: clamp(25px, 5vw, 36px);
+    line-height: 1.4;
+}
+
+h2 {
+    margin: 0 0 24px;
+    color: #54718d;
+    font-size: 17px;
+    letter-spacing: 1.5px;
+    direction: ltr;
+}
+
+p {
+    font-size: 18px;
+}
+
+.intro, .contact {
+    max-width: 580px;
+    margin: 18px auto;
+    padding: 18px;
+    border: 1px solid #d8e8f7;
+    border-radius: 12px;
+    background: #f7fbff;
+}
+
+.contact {
+    color: #334e68;
+    font-weight: 600;
+}
+
+.contact a {
+    color: #0759a5;
+    text-decoration: none;
+    direction: ltr;
+    display: inline-block;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+button {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 10px;
+    background: #0759a5;
+    color: #fff;
+    font: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    background: #064780;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: #e8f2ff;
+    color: #0759a5;
+    border: 1px solid #b9d5ef;
+}
+
+.secondary-btn:hover {
+    background: #d5e8fa;
+}
+
+.welcome-message {
+    min-height: 32px;
+    margin: 18px 0 0;
+    color: #087443;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 22px;
+    color: #54718d;
+    font-size: 14px;
+}
+
+body.alt-theme {
+    background: linear-gradient(135deg, #fff4e6, #ffe2c2);
+}
+
+@media (max-width: 480px) {
+    .profile-card {
+        padding: 28px 18px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
